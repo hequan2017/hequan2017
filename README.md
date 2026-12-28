@@ -4,9 +4,23 @@
 
 我希望团队共享 GPU 时，不用逐台登录服务器查找空闲显卡。选好镜像和资源规格后，平台会自动匹配节点、创建容器，用户可以直接从浏览器进入开发环境。
 
-## 近期代码提交
+## 最新提交
 
-每个项目选取一条近期代码提交，点击提交号可查看具体改动。日期为北京时间。
+<!-- recent-commits:start -->
+| 北京时间 | 仓库 | 提交 |
+| --- | --- | --- |
+| 2026-12-25 15:15 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`ca834b7`](https://github.com/hequan2017/go-micro-services-admin/commit/ca834b70bb35e2d0b47283f50b9fd68f6dcce8eb) 新增数据字典管理、接口和测试 |
+| 2026-12-25 13:16 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`ebcff49`](https://github.com/hequan2017/go-micro-services-admin/commit/ebcff49a195c2bace1672b60f7c546bfc257d941) 修复操作日志测试对运行时间的依赖 |
+| 2026-12-25 12:22 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`7d31d2f`](https://github.com/hequan2017/go-micro-services-admin/commit/7d31d2fd05e6ca6b7d7de4b474d72837783c9523) 推送时执行测试，发布版本标签时创建 Release |
+| 2026-12-25 11:34 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`7e7623c`](https://github.com/hequan2017/go-micro-services-admin/commit/7e7623c734f1e477b1d40345140a9982a35a250e) 增加操作日志并修复测试发现的问题 |
+| 2026-12-25 09:59 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`a684a78`](https://github.com/hequan2017/go-micro-services-admin/commit/a684a78ad0dfef4d5522da56ea64989aa3d5cb41) 增加个人资料管理、登录限流、健康检查和首页统计 |
+<!-- recent-commits:end -->
+
+[查看全部公开提交](https://github.com/search?q=author%3Ahequan2017+is%3Apublic+-repo%3Ahequan2017%2Fhequan2017&type=commits&s=committer-date&o=desc)
+
+## 项目精选
+
+以下是各项目的代表性改动，点击提交号可查看详情。
 
 | 项目 | 代码改动 | 提交记录 |
 | --- | --- | --- |
@@ -51,9 +65,9 @@ I’m a full-stack engineer building infrastructure tools in **Go** and **Python
 
 I want teams to spend less time looking for an idle GPU and setting up a development environment. Users choose an image and a resource profile. The platform finds a suitable host and starts a container that users can access from their browser.
 
-### Recent code commits
+### [Latest commits](#最新提交) · Project highlights
 
-One recent code change per project. Dates are in UTC+8. Select a commit to see the diff.
+One selected change per project. Dates are in UTC+8. Select a commit to see the diff.
 
 | Project | Change | Commit |
 | --- | --- | --- |
