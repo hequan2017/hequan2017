@@ -9,11 +9,11 @@
 <!-- recent-commits:start -->
 | 北京时间 | 仓库 | 提交 |
 | --- | --- | --- |
-| 2026-12-25 15:15 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`ca834b7`](https://github.com/hequan2017/go-micro-services-admin/commit/ca834b70bb35e2d0b47283f50b9fd68f6dcce8eb) 新增数据字典管理、接口和测试 |
-| 2026-12-25 13:16 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`ebcff49`](https://github.com/hequan2017/go-micro-services-admin/commit/ebcff49a195c2bace1672b60f7c546bfc257d941) 修复操作日志测试对运行时间的依赖 |
-| 2026-12-25 12:22 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`7d31d2f`](https://github.com/hequan2017/go-micro-services-admin/commit/7d31d2fd05e6ca6b7d7de4b474d72837783c9523) 推送时执行测试，发布版本标签时创建 Release |
-| 2026-12-25 11:34 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`7e7623c`](https://github.com/hequan2017/go-micro-services-admin/commit/7e7623c734f1e477b1d40345140a9982a35a250e) 增加操作日志并修复测试发现的问题 |
-| 2026-12-25 09:59 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`a684a78`](https://github.com/hequan2017/go-micro-services-admin/commit/a684a78ad0dfef4d5522da56ea64989aa3d5cb41) 增加个人资料管理、登录限流、健康检查和首页统计 |
+| 2026-12-25 15:15 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`ca834b7`](https://github.com/hequan2017/go-micro-services-admin/commit/ca834b70bb35e2d0b47283f50b9fd68f6dcce8eb) 更新 61 个文件（+5428 / −111） |
+| 2026-12-25 13:16 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`ebcff49`](https://github.com/hequan2017/go-micro-services-admin/commit/ebcff49a195c2bace1672b60f7c546bfc257d941) fix(test): stop the operation log test from depending on the time of day |
+| 2026-12-25 12:22 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`7d31d2f`](https://github.com/hequan2017/go-micro-services-admin/commit/7d31d2fd05e6ca6b7d7de4b474d72837783c9523) ci: test on every push and publish Releases from version tags |
+| 2026-12-25 11:34 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`7e7623c`](https://github.com/hequan2017/go-micro-services-admin/commit/7e7623c734f1e477b1d40345140a9982a35a250e) feat: add operation logs, with the fixes found while testing them |
+| 2026-12-25 09:59 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`a684a78`](https://github.com/hequan2017/go-micro-services-admin/commit/a684a78ad0dfef4d5522da56ea64989aa3d5cb41) feat: add profile self-service, login throttle, health probes and dashboard summary |
 <!-- recent-commits:end -->
 
 [查看全部公开提交](https://github.com/search?q=author%3Ahequan2017+is%3Apublic+-repo%3Ahequan2017%2Fhequan2017&type=commits&s=committer-date&o=desc)
