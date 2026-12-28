@@ -1,0 +1,105 @@
+name: 更新主页最新提交
+
+on:
+  schedule:
+    # 北京时间每天 08:17
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/recent-commits.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-recent-commits
+
+jobs:
+  refresh:
+    if: github.repository == 'hequan2017/hequan2017'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 仅刷新 README 中的公开提交记录
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import base64
+          import html
+          import json
+          import os
+          import re
+          from datetime import datetime, timedelta, timezone
+          from urllib.request import Request, urlopen
+
+          profile = os.environ["GITHUB_REPOSITORY"]
+          owner = profile.split("/")[0]
+          headers = {"Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                     "Accept": "application/vnd.github+json", "Content-Type": "application/json"}
+
+
+          def api(path, body=None):
+              data = json.dumps(body).encode() if body is not None else None
+              req = Request("https://api.github.com" + path, data=data, headers=headers,
+                            method="PUT" if data else "GET")
+              with urlopen(req, timeout=30) as response:
+                  return json.load(response)
+
+
+          def recent_commits():
+              changes = []
+              page = 1
+              while True:
+                  repos = api(f"/users/{owner}/repos?type=owner&sort=pushed&direction=desc&per_page=100&page={page}")
+                  for repo in repos:
+                      if repo["private"] or repo["fork"] or repo["full_name"] == profile or not repo["size"]:
+                          continue
+                      if len(changes) >= 5 and repo["pushed_at"] < changes[4][0]:
+                          return changes[:5]
+                      name = repo["name"]
+                      commits = api(f"/repos/{owner}/{name}/commits?author={owner}&per_page=30")
+                      for item in commits:
+                          if len(item["parents"]) > 1 or (item.get("author") or {}).get("type") == "Bot":
+                              continue
+                          commit = item["commit"]
+                          changes.append((commit["committer"]["date"], name, item["sha"], commit["message"]))
+                      changes.sort(reverse=True)
+                  if len(repos) < 100:
+                      return changes[:5]
+                  page += 1
+
+
+          def row(change):
+              stamp, name, sha, message = change
+              local = datetime.fromisoformat(stamp).astimezone(timezone(timedelta(hours=8)))
+              url = f"https://github.com/{owner}/{name}"
+              title = message.strip().partition("\n")[0][:90]
+              if not title or title.isdecimal():
+                  detail = api(f"/repos/{owner}/{name}/commits/{sha}")
+                  stats = detail["stats"]
+                  title = f"更新 {len(detail['files'])} 个文件（+{stats['additions']} / −{stats['deletions']}）"
+              title = re.sub(r"([\\`*_\[\]~|])", r"\\\1", html.escape(title))
+              return (f"| {local:%Y-%m-%d %H:%M} | [{name}]({url}/commits/) | "
+                      f"[`{sha[:7]}`]({url}/commit/{sha}) {title} |")
+
+
+          path = f"/repos/{profile}/contents/README.md"
+          file = api(path + "?ref=main")
+          original = base64.b64decode(file["content"]).decode()
+          start, end = "<!-- recent-commits:start -->", "<!-- recent-commits:end -->"
+          if original.count(start) != 1 or original.count(end) != 1 or original.index(start) > original.index(end):
+              raise ValueError("README 中的提交记录标记缺失、重复或顺序错误")
+          changes = recent_commits()
+          if not changes:
+              raise ValueError("未获取到提交记录，保留原内容")
+          lines = ["| 北京时间 | 仓库 | 提交 |", "| --- | --- | --- |", *map(row, changes)]
+          result = original.split(start)[0] + start + "\n" + "\n".join(lines) + "\n" + end + original.split(end)[1]
+          if result != original:
+              saved = api(path, {"branch": "main", "sha": file["sha"],
+                                 "message": "docs: 刷新主页最新提交记录",
+                                 "content": base64.b64encode(result.encode()).decode()})
+              print(saved["commit"]["html_url"])
+          else:
+              print("提交列表无变化，跳过写入")
