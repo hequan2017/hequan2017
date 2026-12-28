@@ -4,15 +4,17 @@
 
 我希望团队共享 GPU 时，不用逐台登录服务器查找空闲显卡。选好镜像和资源规格后，平台会自动匹配节点、创建容器，用户可以直接从浏览器进入开发环境。
 
-## 最近更新 · 2026 年 11–12 月
+## 近期代码提交
 
-| 项目 | 简介 |
-| --- | --- |
-| [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin) | **微服务后台模板**。用 go-zero 和 Vue 3 搭建管理后台，通过一个 REST 入口调用两个 gRPC 服务，内置角色权限和操作日志。 |
-| [go-docker-manage](https://github.com/hequan2017/go-docker-manage) | **云游戏平台**。用 Windows GPU-P 为每个会话分配独立虚拟机，通过 NVENC 编码和 WebRTC 串流游戏画面。 |
-| [new-ops](https://github.com/hequan2017/new-ops) | **白泽运维平台**。资产管理、WebSSH、批量作业和发布流水线以插件形式接入，共用一套资产数据和权限系统。 |
-| [Terminator-Agent](https://github.com/hequan2017/Terminator-Agent) | **Linux 运维助手**。用自然语言描述故障，助手通过 SSH 收集诊断信息。修改操作需要人工审批，全程保留审计记录。 |
-| [bigmodel](https://github.com/hequan2017/bigmodel) | **知识问答与在线考试原型**。用 Go、PostgreSQL 和 pgvector 构建问答应用，探索如何在文档切分时保留标题和表格。 |
+每个项目选取一条近期代码提交，点击提交号可查看具体改动。日期为北京时间。
+
+| 项目 | 代码改动 | 提交记录 |
+| --- | --- | --- |
+| [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin)<br>go-zero + Vue 3 微服务后台 | 新增数据字典管理页面、接口和测试。 | 2026-12-25<br>[`ca834b7`](https://github.com/hequan2017/go-micro-services-admin/commit/ca834b70bb35e2d0b47283f50b9fd68f6dcce8eb) |
+| [go-docker-manage](https://github.com/hequan2017/go-docker-manage)<br>基于 Windows GPU-P 和 WebRTC 的云游戏平台 | 支持通过环境变量配置 STUN/TURN 服务器，并增加配置校验。 | 2026-12-13<br>[`2d289b3`](https://github.com/hequan2017/go-docker-manage/commit/2d289b37e410fc4ef56583e904bba0e417369e29) |
+| [new-ops](https://github.com/hequan2017/new-ops)<br>白泽运维平台，整合主机管理、批量作业和发布流水线 | 统一大模型运维模块中 120 处错误响应，方便客户端按错误码处理。 | 2026-12-12<br>[`d16a3bf`](https://github.com/hequan2017/new-ops/commit/d16a3bf2a9e2a64f671c9b998c708e70cd7fe6d0) |
+| [Terminator-Agent](https://github.com/hequan2017/Terminator-Agent)<br>通过 SSH 排查 Linux 故障的 AI 助手 | 加入对话式排障、命令审批、操作审计和滚动发布。 | 2026-11-17<br>[`9e52452`](https://github.com/hequan2017/Terminator-Agent/commit/9e524529ce1045e47c39c1a962332ff37d4af1ee) |
+| [bigmodel](https://github.com/hequan2017/bigmodel)<br>基于 Go 和 pgvector 的知识问答与在线考试原型 | 按文档结构切分内容，减少标题和表格被拆散的情况。 | 2026-11-15<br>[`affc118`](https://github.com/hequan2017/bigmodel/commit/affc118a1354ba63b79d22f31d9f408f3ffa807a) |
 
 ## GPU 与容器平台
 
@@ -49,15 +51,17 @@ I’m a full-stack engineer building infrastructure tools in **Go** and **Python
 
 I want teams to spend less time looking for an idle GPU and setting up a development environment. Users choose an image and a resource profile. The platform finds a suitable host and starts a container that users can access from their browser.
 
-### Recent updates · November–December 2026
+### Recent code commits
 
-| Project | Overview |
-| --- | --- |
-| [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin) | A go-zero and Vue 3 admin starter with a REST gateway, two gRPC services, role-based access control, and audit logs. |
-| [go-docker-manage](https://github.com/hequan2017/go-docker-manage) | A cloud gaming platform that assigns each session a Windows GPU-P virtual machine and streams NVENC-encoded video over WebRTC. |
-| [new-ops](https://github.com/hequan2017/new-ops) | A modular operations platform where browser terminals, batch jobs, and release pipelines share one inventory and permission model. |
-| [Terminator-Agent](https://github.com/hequan2017/Terminator-Agent) | A Linux troubleshooting assistant that gathers evidence over SSH, requests approval for changes, and logs its actions. |
-| [bigmodel](https://github.com/hequan2017/bigmodel) | A Go prototype for document Q&A and online exams using PostgreSQL and pgvector. It preserves headings and tables when splitting documents for retrieval. |
+One recent code change per project. Dates are in UTC+8. Select a commit to see the diff.
+
+| Project | Change | Commit |
+| --- | --- | --- |
+| [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin)<br>Microservice admin starter built with go-zero and Vue 3 | Added the data dictionary UI, API, and tests. | 2026-12-25<br>[`ca834b7`](https://github.com/hequan2017/go-micro-services-admin/commit/ca834b70bb35e2d0b47283f50b9fd68f6dcce8eb) |
+| [go-docker-manage](https://github.com/hequan2017/go-docker-manage)<br>Cloud gaming with Windows GPU-P and WebRTC | Added environment overrides and validation for STUN/TURN servers. | 2026-12-13<br>[`2d289b3`](https://github.com/hequan2017/go-docker-manage/commit/2d289b37e410fc4ef56583e904bba0e417369e29) |
+| [new-ops](https://github.com/hequan2017/new-ops)<br>Modular platform for inventory, batch jobs, and releases | Standardized error codes at 120 response sites in the LLM operations API. | 2026-12-12<br>[`d16a3bf`](https://github.com/hequan2017/new-ops/commit/d16a3bf2a9e2a64f671c9b998c708e70cd7fe6d0) |
+| [Terminator-Agent](https://github.com/hequan2017/Terminator-Agent)<br>AI assistant for troubleshooting Linux hosts over SSH | Introduced conversational diagnostics, command approvals, audit logs, and rolling deployments. | 2026-11-17<br>[`9e52452`](https://github.com/hequan2017/Terminator-Agent/commit/9e524529ce1045e47c39c1a962332ff37d4af1ee) |
+| [bigmodel](https://github.com/hequan2017/bigmodel)<br>Document Q&A and exam prototype built with Go and pgvector | Grouped text by document structure to keep headings and tables intact. | 2026-11-15<br>[`affc118`](https://github.com/hequan2017/bigmodel/commit/affc118a1354ba63b79d22f31d9f408f3ffa807a) |
 
 ### GPU and container platforms
 
