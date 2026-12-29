@@ -9,11 +9,11 @@
 <!-- recent-commits:start -->
 | 北京时间 | 仓库 | 提交 |
 | --- | --- | --- |
+| 2026-12-29 14:26 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`b2892d4`](https://github.com/hequan2017/go-micro-services-admin/commit/b2892d45bfd3759762de78ab27456d87cd13416d) perf: load user roles in one query, and stop reloading the dictionary list on every item c |
+| 2026-12-28 18:19 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`8667bdd`](https://github.com/hequan2017/go-micro-services-admin/commit/8667bdd038444f3f5fbbd6cf205802947ea51077) docs: add API and error-code references, and catch the docs up with dictionaries |
 | 2026-12-25 15:15 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`ca834b7`](https://github.com/hequan2017/go-micro-services-admin/commit/ca834b70bb35e2d0b47283f50b9fd68f6dcce8eb) 更新 61 个文件（+5428 / −111） |
 | 2026-12-25 13:16 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`ebcff49`](https://github.com/hequan2017/go-micro-services-admin/commit/ebcff49a195c2bace1672b60f7c546bfc257d941) fix(test): stop the operation log test from depending on the time of day |
 | 2026-12-25 12:22 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`7d31d2f`](https://github.com/hequan2017/go-micro-services-admin/commit/7d31d2fd05e6ca6b7d7de4b474d72837783c9523) ci: test on every push and publish Releases from version tags |
-| 2026-12-25 11:34 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`7e7623c`](https://github.com/hequan2017/go-micro-services-admin/commit/7e7623c734f1e477b1d40345140a9982a35a250e) feat: add operation logs, with the fixes found while testing them |
-| 2026-12-25 09:59 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`a684a78`](https://github.com/hequan2017/go-micro-services-admin/commit/a684a78ad0dfef4d5522da56ea64989aa3d5cb41) feat: add profile self-service, login throttle, health probes and dashboard summary |
 <!-- recent-commits:end -->
 
 [查看全部公开提交](https://github.com/search?q=author%3Ahequan2017+is%3Apublic+-repo%3Ahequan2017%2Fhequan2017&type=commits&s=committer-date&o=desc)
