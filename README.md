@@ -9,11 +9,11 @@
 <!-- recent-commits:start -->
 | 北京时间 | 仓库 | 提交 |
 | --- | --- | --- |
-| 2026-12-29 14:26 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`b2892d4`](https://github.com/hequan2017/go-micro-services-admin/commit/b2892d45bfd3759762de78ab27456d87cd13416d) perf: load user roles in one query, and stop reloading the dictionary list on every item c |
-| 2026-12-28 18:19 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`8667bdd`](https://github.com/hequan2017/go-micro-services-admin/commit/8667bdd038444f3f5fbbd6cf205802947ea51077) docs: add API and error-code references, and catch the docs up with dictionaries |
-| 2026-12-25 15:15 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`ca834b7`](https://github.com/hequan2017/go-micro-services-admin/commit/ca834b70bb35e2d0b47283f50b9fd68f6dcce8eb) 更新 61 个文件（+5428 / −111） |
-| 2026-12-25 13:16 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`ebcff49`](https://github.com/hequan2017/go-micro-services-admin/commit/ebcff49a195c2bace1672b60f7c546bfc257d941) fix(test): stop the operation log test from depending on the time of day |
-| 2026-12-25 12:22 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`7d31d2f`](https://github.com/hequan2017/go-micro-services-admin/commit/7d31d2fd05e6ca6b7d7de4b474d72837783c9523) ci: test on every push and publish Releases from version tags |
+| 2026-12-29 23:26 | [tech-blog](https://github.com/hequan2017/tech-blog/commits/) | [`525f11b`](https://github.com/hequan2017/tech-blog/commit/525f11b6bc650212a7673926273cd5895b4fc8b5) docs: 扩充中英文 README，补充专题导读、站点结构与内容维护指南 |
+| 2026-12-29 23:17 | [tech-blog](https://github.com/hequan2017/tech-blog/commits/) | [`2517899`](https://github.com/hequan2017/tech-blog/commit/2517899b5653d514c1994b5f5175f388108d36a0) fix: 避免含括号的文章链接被截断，核对分类和年份目录与文末引用 |
+| 2026-12-29 23:13 | [tech-blog](https://github.com/hequan2017/tech-blog/commits/) | [`7ae348b`](https://github.com/hequan2017/tech-blog/commit/7ae348bee01f9d5b7f0a7b58c085ba07934f7d6f) fix: 校正 Go 部门同步、任务调度、网卡速率、队列和配置读写示例 |
+| 2026-12-29 23:08 | [tech-blog](https://github.com/hequan2017/tech-blog/commits/) | [`ccb1795`](https://github.com/hequan2017/tech-blog/commit/ccb1795c0250007ac2ce2dd936619001ad9cc2f0) fix: 修正 Go 批量写入、角色授权、REST 空值和 Swagger 路由的双语示例 |
+| 2026-12-29 22:59 | [tech-blog](https://github.com/hequan2017/tech-blog/commits/) | [`82b375c`](https://github.com/hequan2017/tech-blog/commit/82b375cd44ac828c4d353ee5f857bc0c74013b0e) fix: 修复 50 篇集群及云平台双语示例中的服务配置、路径与部署错误 |
 <!-- recent-commits:end -->
 
 [查看全部公开提交](https://github.com/search?q=author%3Ahequan2017+is%3Apublic+-repo%3Ahequan2017%2Fhequan2017&type=commits&s=committer-date&o=desc)
