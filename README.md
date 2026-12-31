@@ -9,11 +9,11 @@
 <!-- recent-commits:start -->
 | 北京时间 | 仓库 | 提交 |
 | --- | --- | --- |
-| 2026-12-29 23:26 | [tech-blog](https://github.com/hequan2017/tech-blog/commits/) | [`525f11b`](https://github.com/hequan2017/tech-blog/commit/525f11b6bc650212a7673926273cd5895b4fc8b5) docs: 扩充中英文 README，补充专题导读、站点结构与内容维护指南 |
-| 2026-12-29 23:17 | [tech-blog](https://github.com/hequan2017/tech-blog/commits/) | [`2517899`](https://github.com/hequan2017/tech-blog/commit/2517899b5653d514c1994b5f5175f388108d36a0) fix: 避免含括号的文章链接被截断，核对分类和年份目录与文末引用 |
-| 2026-12-29 23:13 | [tech-blog](https://github.com/hequan2017/tech-blog/commits/) | [`7ae348b`](https://github.com/hequan2017/tech-blog/commit/7ae348bee01f9d5b7f0a7b58c085ba07934f7d6f) fix: 校正 Go 部门同步、任务调度、网卡速率、队列和配置读写示例 |
-| 2026-12-29 23:08 | [tech-blog](https://github.com/hequan2017/tech-blog/commits/) | [`ccb1795`](https://github.com/hequan2017/tech-blog/commit/ccb1795c0250007ac2ce2dd936619001ad9cc2f0) fix: 修正 Go 批量写入、角色授权、REST 空值和 Swagger 路由的双语示例 |
-| 2026-12-29 22:59 | [tech-blog](https://github.com/hequan2017/tech-blog/commits/) | [`82b375c`](https://github.com/hequan2017/tech-blog/commit/82b375cd44ac828c4d353ee5f857bc0c74013b0e) fix: 修复 50 篇集群及云平台双语示例中的服务配置、路径与部署错误 |
+| 2026-12-30 19:47 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`69f8667`](https://github.com/hequan2017/go-micro-services-admin/commit/69f866791bcc8af8be41ccb8249c0d6325d99afb) fix(deploy): log the address actually registered to Nacos, and give the web container a ti |
+| 2026-12-30 19:20 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`e799a37`](https://github.com/hequan2017/go-micro-services-admin/commit/e799a37b154815717682b271cc5b94b792f6dd72) fix(auth): refuse an empty JWT secret at startup, and test the token helpers |
+| 2026-12-30 19:20 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`3132311`](https://github.com/hequan2017/go-micro-services-admin/commit/31323114229d274e1315a2dbd86298ad036ea0b9) docs: release v1.2.0 |
+| 2026-12-30 19:20 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`0b07590`](https://github.com/hequan2017/go-micro-services-admin/commit/0b07590852d2b99e748270ea8b77ba28812db993) feat(deploy): containerise the services and add a one-command deploy script |
+| 2026-12-30 18:29 | [go-micro-services-admin](https://github.com/hequan2017/go-micro-services-admin/commits/) | [`7c30344`](https://github.com/hequan2017/go-micro-services-admin/commit/7c3034400af34aab9ad0b9cd40ff4b57470aa1f8) docs: release v1.1.0 |
 <!-- recent-commits:end -->
 
 [查看全部公开提交](https://github.com/search?q=author%3Ahequan2017+is%3Apublic+-repo%3Ahequan2017%2Fhequan2017&type=commits&s=committer-date&o=desc)
